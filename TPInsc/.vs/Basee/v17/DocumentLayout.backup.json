@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\viewmodel\\registrationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\viewmodel\\registrationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\mappers\\registrationmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\mappers\\registrationmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\migrations\\20251231102818_app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\migrations\\20251231102818_app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\hp\\desktop\\orta\\userr\\basee\\basee\\views\\registrations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\views\\registrations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 12,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationMapper.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Mappers\\RegistrationMapper.cs",
+              "RelativeDocumentMoniker": "Basee\\Mappers\\RegistrationMapper.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Mappers\\RegistrationMapper.cs",
+              "RelativeToolTip": "Basee\\Mappers\\RegistrationMapper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:57:20.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Program.cs",
+              "RelativeDocumentMoniker": "Basee\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Program.cs",
+              "RelativeToolTip": "Basee\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:39:48.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251231102818_app.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Migrations\\20251231102818_app.cs",
+              "RelativeDocumentMoniker": "Basee\\Migrations\\20251231102818_app.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Migrations\\20251231102818_app.cs",
+              "RelativeToolTip": "Basee\\Migrations\\20251231102818_app.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:28:18.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Views\\registrations\\Create.cshtml",
+              "RelativeDocumentMoniker": "Basee\\Views\\registrations\\Create.cshtml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Views\\registrations\\Create.cshtml",
+              "RelativeToolTip": "Basee\\Views\\registrations\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T10:27:36.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "registrationsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Controllers\\registrationsController.cs",
+              "RelativeDocumentMoniker": "Basee\\Controllers\\registrationsController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Controllers\\registrationsController.cs",
+              "RelativeToolTip": "Basee\\Controllers\\registrationsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAxwBEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:25:25.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegistrationVM.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\ViewModel\\RegistrationVM.cs",
+              "RelativeDocumentMoniker": "Basee\\ViewModel\\RegistrationVM.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\ViewModel\\RegistrationVM.cs",
+              "RelativeToolTip": "Basee\\ViewModel\\RegistrationVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:15:03.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "registration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Models\\registration.cs",
+              "RelativeDocumentMoniker": "Basee\\Models\\registration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\Models\\registration.cs",
+              "RelativeToolTip": "Basee\\Models\\registration.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:21:29.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\appsettings.json",
+              "RelativeDocumentMoniker": "Basee\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\orta\\Userr\\Basee\\Basee\\appsettings.json",
+              "RelativeToolTip": "Basee\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T10:25:43.378Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 388,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

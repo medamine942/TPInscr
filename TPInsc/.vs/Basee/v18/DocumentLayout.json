@@ -1,0 +1,304 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\repositories\\interfaces\\iregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\repositories\\interfaces\\iregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\repositories\\registrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\repositories\\registrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\data\\baseecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\data\\baseecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\mappers\\registrationmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\mappers\\registrationmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\migrations\\20251231102818_app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\migrations\\20251231102818_app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\viewmodel\\users\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\viewmodel\\users\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\viewmodel\\registrationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\viewmodel\\registrationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|c:\\users\\dell\\desktop\\basee\\basee\\basee\\views\\registrations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D870FE69-D99C-41BC-8927-05A9A354338D}|Basee\\Basee.csproj|solutionrelative:basee\\views\\registrations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 12,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseeContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Data\\BaseeContext.cs",
+              "RelativeDocumentMoniker": "Basee\\Data\\BaseeContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Data\\BaseeContext.cs",
+              "RelativeToolTip": "Basee\\Data\\BaseeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:43:40.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Basee\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Basee\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:36:59.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\ViewModel\\Users\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "Basee\\ViewModel\\Users\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\ViewModel\\Users\\RegisterVM.cs",
+              "RelativeToolTip": "Basee\\ViewModel\\Users\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:53.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Basee\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Models\\User.cs",
+              "RelativeToolTip": "Basee\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA7wAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:46.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Basee\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Basee\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:42.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Repositories\\RegistrationRepository.cs",
+              "RelativeDocumentMoniker": "Basee\\Repositories\\RegistrationRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Repositories\\RegistrationRepository.cs",
+              "RelativeToolTip": "Basee\\Repositories\\RegistrationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRegistrationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Repositories\\Interfaces\\IRegistrationRepository.cs",
+              "RelativeDocumentMoniker": "Basee\\Repositories\\Interfaces\\IRegistrationRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Repositories\\Interfaces\\IRegistrationRepository.cs",
+              "RelativeToolTip": "Basee\\Repositories\\Interfaces\\IRegistrationRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Views\\registrations\\Create.cshtml",
+              "RelativeDocumentMoniker": "Basee\\Views\\registrations\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Views\\registrations\\Create.cshtml",
+              "RelativeToolTip": "Basee\\Views\\registrations\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T11:26:18.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "registrationsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Controllers\\registrationsController.cs",
+              "RelativeDocumentMoniker": "Basee\\Controllers\\registrationsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Controllers\\registrationsController.cs",
+              "RelativeToolTip": "Basee\\Controllers\\registrationsController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAWwCUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Program.cs",
+              "RelativeDocumentMoniker": "Basee\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Program.cs",
+              "RelativeToolTip": "Basee\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvycAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251231102818_app.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Migrations\\20251231102818_app.cs",
+              "RelativeDocumentMoniker": "Basee\\Migrations\\20251231102818_app.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Migrations\\20251231102818_app.cs",
+              "RelativeToolTip": "Basee\\Migrations\\20251231102818_app.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegistrationVM.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\ViewModel\\RegistrationVM.cs",
+              "RelativeDocumentMoniker": "Basee\\ViewModel\\RegistrationVM.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\ViewModel\\RegistrationVM.cs",
+              "RelativeToolTip": "Basee\\ViewModel\\RegistrationVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Models\\Registration.cs",
+              "RelativeDocumentMoniker": "Basee\\Models\\Registration.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Models\\Registration.cs",
+              "RelativeToolTip": "Basee\\Models\\Registration.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegistrationMapper.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Mappers\\RegistrationMapper.cs",
+              "RelativeDocumentMoniker": "Basee\\Mappers\\RegistrationMapper.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\Mappers\\RegistrationMapper.cs",
+              "RelativeToolTip": "Basee\\Mappers\\RegistrationMapper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:26:18.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\appsettings.json",
+              "RelativeDocumentMoniker": "Basee\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Basee\\Basee\\Basee\\appsettings.json",
+              "RelativeToolTip": "Basee\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T11:26:18.764Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 388,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
